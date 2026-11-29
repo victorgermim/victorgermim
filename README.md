@@ -16,7 +16,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack pleno na **TMB**, em São Paulo. Fora de lá, faço sistemas e sites para pequenas e médias empresas como freelancer.
+Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Fora de lá, faço sistemas e sites para pequenas e médias empresas como freelancer.
 
 Gosto de software que aguenta o dia a dia: fila que não manda mensagem em dobro, deploy que só sai com os testes verdes, painel que o operador entende sem treinamento.
 
