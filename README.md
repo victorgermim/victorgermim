@@ -38,7 +38,13 @@ Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Trab
 
 ## Código aberto
 
-- [**system-design-explainer-pt**](https://github.com/victorgermim/system-design-explainer-pt): tradução completa para pt-BR de um explicador interativo de system design, que mostra como YouTube, Uber, Amazon e mais 30 sistemas são construídos.
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**recado**](https://github.com/victorgermim/recado) | Mensageria transacional para hotelaria e serviços. A fila é o próprio PostgreSQL (`FOR UPDATE SKIP LOCKED`), cada canal tem seu ritmo, opt-out é respeitado e nada é enviado em dobro. CI com 100% de cobertura e E2E. Demo com `docker compose up`. | Node.js · Fastify · Prisma · PostgreSQL · Next.js · Playwright |
+| [**site-negocio-local**](https://github.com/victorgermim/site-negocio-local) | Modelo white label de site para negócio local, que gera páginas por serviço, cidade e bairro com dados estruturados para SEO local. | Next.js 16 · Tailwind 4 · GSAP |
+| [**portal-cliente-crm**](https://github.com/victorgermim/portal-cliente-crm) | Portal do cliente com CRM de leads num quadro por etapa, financeiro com Pix e modo demo. | Next.js · Node.js · MySQL |
+| [**portfolio-dev**](https://github.com/victorgermim/portfolio-dev) | Modelo de portfólio estático e pré-renderizado, com galeria 3D em Three.js. Tudo vem de um arquivo de dados. | HTML · CSS · JavaScript · Three.js |
+| [**system-design-explainer-pt**](https://github.com/victorgermim/system-design-explainer-pt) | Tradução completa para pt-BR de um explicador interativo de system design. | TypeScript · React |
 
 ## Stack
 
