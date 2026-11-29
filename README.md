@@ -1,35 +1,40 @@
 <p align="center">
-  <img width="100%" alt="Victor Germim, desenvolvedor full stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1033,55:6d28d9,100:a855f7&height=220&section=header&text=Victor%20Germim&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descSize=20&descAlignY=57&animation=fadeIn" />
+  <img width="100%" alt="Victor Germim, desenvolvedor full stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:01243a,45:063d5b,75:16567a,100:367aab&height=220&section=header&text=Victor%20Germim&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descSize=20&descAlignY=57&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <a href="https://victorgermim.com">
-    <img alt="Sistemas que rodam em produção. Node.js, TypeScript, C#/.NET e PostgreSQL. Filas, automação e IA aplicada. Deploy só com teste verde." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=640&height=44&lines=Sistemas+que+rodam+em+produ%C3%A7%C3%A3o;Node.js+%C2%B7+TypeScript+%C2%B7+C%23%2F.NET+%C2%B7+PostgreSQL;Filas%2C+automa%C3%A7%C3%A3o+e+IA+aplicada;Deploy+s%C3%B3+com+teste+verde" />
+  <a href="https://victorgermim.com.br">
+    <img alt="Arquitetura de software para produção. CI/CD com testes E2E em cada push. Segurança desde o primeiro commit. Interfaces que dispensam manual." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3B88C3&center=true&vCenter=true&width=640&height=44&lines=Arquitetura+de+software+para+produ%C3%A7%C3%A3o;CI%2FCD+com+testes+E2E+em+cada+push;Seguran%C3%A7a+desde+o+primeiro+commit;Interfaces+que+dispensam+manual" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://victorgermim.com.br"><img alt="Site: victorgermim.com.br" src="https://img.shields.io/badge/victorgermim.com.br-0d1117?style=for-the-badge&logo=googlechrome&logoColor=a855f7" /></a>
-  <a href="https://www.linkedin.com/in/victor-germim"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2E4NTVmNyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" /></a>
-  <a href="mailto:vitgermim@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=a855f7" /></a>
+  <a href="https://victorgermim.com.br"><img alt="Site: victorgermim.com.br" src="https://img.shields.io/badge/victorgermim.com.br-0d1117?style=for-the-badge&logo=googlechrome&logoColor=3b88c3" /></a>
+  <a href="https://www.linkedin.com/in/victor-germim"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzNiODhjMyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1MC0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczMHYyMC41NEMwIDIzLjIzLjc5IDI0IDEuNzcgMjRoMjAuNDVjLjk4IDAgMS43OC0uNzcgMS43OC0xLjczVjEuNzNDMjQgLjc3IDIzLjIgMCAyMi4yMiAweiIvPjwvc3ZnPg==" /></a>
+  <a href="mailto:vitgermim@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=3b88c3" /></a>
 </p>
 
 ## Sobre mim
 
-Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Fora de lá, faço sistemas e sites para pequenas e médias empresas como freelancer.
+Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Trabalho do banco de dados à interface. A parte de que mais gosto fica entre as duas pontas: as decisões de arquitetura, os testes que barram um deploy ruim e os detalhes de segurança e usabilidade que ninguém percebe quando estão certos.
 
-Gosto de software que aguenta o dia a dia: fila que não manda mensagem em dobro, deploy que só sai com os testes verdes, painel que o operador entende sem treinamento.
+## O que eu levo para um projeto
 
-> Quase todo o meu código é de cliente, por isso a maior parte dos commits fica em repositórios privados. O gráfico lá embaixo mostra essa parte.
+### Arquitetura de software
+- Monorepos e monólitos modulares com fronteiras claras. Uso Clean Architecture e DDD quando o domínio pede, e registro o porquê de cada decisão.
+- Prefiro a peça simples que dá conta à infraestrutura que ninguém precisa. Um exemplo: fila no próprio PostgreSQL com `FOR UPDATE SKIP LOCKED` antes de pensar em Redis, com idempotência para nada ser processado em dobro.
 
-## Em produção (código fechado)
+### Pipelines automatizados
+- CI no GitHub Actions que roda checagem de tipos, testes unitários e de integração e E2E com Playwright contra um banco de verdade.
+- Cobertura mínima exigida e deploy liberado só quando a esteira inteira passa. Ninguém publica na mão.
 
-| Sistema | O que resolve | Stack |
-|---|---|---|
-| **Central de mensagens para hotelaria** | Envia boas-vindas e volte sempre aos hóspedes a partir das reservas. A fila é o próprio Postgres (`FOR UPDATE SKIP LOCKED`), cada número tem seu ritmo, quem pede para sair não recebe mais e nada é reenviado em dobro. Teste de carga com 150 mil mensagens. A CI exige 100% de cobertura antes de liberar o deploy. | Node.js 24 · Fastify · Prisma · PostgreSQL 17 · Next.js 16 · Playwright · Docker |
-| **Premiação de agentes de viagem** | O hotel calcula e paga bônus (overs) aos agentes que vendem diárias, com painel próprio e API documentada. | Node.js · Express · Knex · MySQL · Next.js 16 · Tailwind · Swagger · Docker |
-| **Pedidos com atendimento por IA** *(em construção)* | Sistema de pedidos para pizzaria, com atendimento por IA e tela de balcão. | C# · .NET 10 · Clean Architecture · DDD · 300+ testes |
-| **Sites para pequenas empresas** | Sites rápidos e bem posicionados na busca local, para restaurantes, escritórios de advocacia, academias e turismo executivo. | Next.js · TypeScript · Tailwind · SEO |
+### Segurança
+- Sessão revogável no servidor, limite de tentativas de login que não se engana com `X-Forwarded-For` forjado, senha com bcrypt e troca obrigatória no primeiro acesso.
+- Headers de proteção (CSP, HSTS, `X-Frame-Options`), segredos fora do código, logs com dados sensíveis mascarados e testes de regressão de segurança rodando na CI.
+
+### UI/UX
+- Interfaces que se explicam sozinhas: estados de carregamento, vazio e erro pensados desde o início, textos claros e feedback a cada ação.
+- Acessibilidade (contraste, navegação por teclado, semântica) e modo escuro. Comecei em design e SEO, e isso ainda pesa em como eu construo.
 
 ## Código aberto
 
@@ -41,10 +46,17 @@ Gosto de software que aguenta o dia a dia: fila que não manda mensagem em dobro
   <img alt="TypeScript, JavaScript, Node.js, C#, .NET, React, Next.js, Vue, Tailwind, PostgreSQL, MySQL, Prisma, Docker, GitHub Actions, Vitest, Linux e Vercel" src="https://skillicons.dev/icons?i=ts,js,nodejs,cs,dotnet,react,nextjs,vue,tailwind,postgres,mysql,prisma,docker,githubactions,vitest,linux,vercel&perline=9&theme=dark" />
 </p>
 
+## Livros que recomendo
+
+| Livro | Autor | Sobre o quê |
+|---|---|---|
+| **Código Limpo** | Robert C. Martin | Nomes, funções, tratamento de erros e testes: como escrever código que outra pessoa consegue manter. |
+| **Entendendo Algoritmos** | Aditya Y. Bhargava | Algoritmos e estruturas de dados explicados com ilustrações, da busca binária à programação dinâmica. |
+
 ## Atividade
 
 <p align="center">
-  <img width="100%" alt="Gráfico 3D das contribuições do último ano" src="profile-3d-contrib/profile-purple-dual.svg" />
+  <img width="100%" alt="Gráfico 3D das contribuições do último ano" src="profile-3d-contrib/profile-blue-dual.svg" />
 </p>
 
 <picture>
@@ -54,5 +66,5 @@ Gosto de software que aguenta o dia a dia: fila que não manda mensagem em dobro
 </picture>
 
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,45:6d28d9,100:1e1033&height=120&section=footer" />
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:367aab,45:16567a,75:063d5b,100:01243a&height=120&section=footer" />
 </p>
