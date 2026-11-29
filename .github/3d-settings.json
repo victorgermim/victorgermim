@@ -1,0 +1,20 @@
+{
+  "type": "normal",
+  "fileName": "profile-purple-dual.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#1f1235",
+  "strongColor": "#6d28d9",
+  "weakColor": "#8b8f98",
+  "radarColor": "#8b5cf6",
+  "growingAnimation": true,
+  "contribColors": ["#efefef", "#e9d5ff", "#c084fc", "#9333ea", "#6b21a8"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#c084fc",
+    "weakColor": "#8b949e",
+    "radarColor": "#a855f7",
+    "contribColors": ["#21262d", "#3b1d6e", "#5b21b6", "#7c3aed", "#c084fc"]
+  }
+}
