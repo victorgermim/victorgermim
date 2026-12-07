@@ -40,6 +40,7 @@ Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Trab
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**maf-agent-orchestrator**](https://github.com/victorgermim/maf-agent-orchestrator) | Orquestrador visual multi-agente com o Microsoft Agent Framework. Monolito modular hexagonal com o Core sem dependência de framework, garantida por teste. Studio em canvas para montar fluxos Single, Handoff, Sequential e Concurrent, tools HTTP e MCP com credenciais criptografadas, canais Chatwoot e Webhook com idempotência e releases versionadas consumidas por API e SSE. Sobe com `docker compose`. | .NET 10 · C# · Microsoft.Agents.AI · PostgreSQL · Next.js · React Flow |
 | [**recado**](https://github.com/victorgermim/recado) | Mensageria transacional para hotelaria e serviços. A fila é o próprio PostgreSQL (`FOR UPDATE SKIP LOCKED`), cada canal tem seu ritmo, opt-out é respeitado e nada é enviado em dobro. CI com 100% de cobertura e E2E. Demo com `docker compose up`. | Node.js · Fastify · Prisma · PostgreSQL · Next.js · Playwright |
 | [**site-negocio-local**](https://github.com/victorgermim/site-negocio-local) | Modelo white label de site para negócio local, que gera páginas por serviço, cidade e bairro com dados estruturados para SEO local. | Next.js 16 · Tailwind 4 · GSAP |
 | [**portal-cliente-crm**](https://github.com/victorgermim/portal-cliente-crm) | Portal do cliente com CRM de leads num quadro por etapa, financeiro com Pix e modo demo. | Next.js · Node.js · MySQL |
