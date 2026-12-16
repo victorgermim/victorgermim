@@ -40,6 +40,7 @@ Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Trab
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**aegis-ops**](https://github.com/victorgermim/aegis-ops) | Resposta a incidentes com agentes de IA e humano no circuito. Alertas entram por webhook autenticado e viram eventos no Pub/Sub com outbox transacional e DLQ. Agentes do Google ADK fazem triagem, investigação e propõem a correção, com RAG híbrido (pgvector + busca textual) sobre 72 runbooks e citações conferidas pelo código. O LLM só escolhe ações de um catálogo fechado com risco fixo; acima de baixo risco, um humano aprova e código determinístico executa. Failover Gemini → Azure OpenAI com circuit breaker no Redis, avaliações em replay na CI e Terraform para GCP. Roda local com emuladores. | Python · FastAPI · Google ADK · LangGraph · PostgreSQL · pgvector · Redis · GCP · Terraform |
 | [**maf-agent-orchestrator**](https://github.com/victorgermim/maf-agent-orchestrator) | Orquestrador visual multi-agente com o Microsoft Agent Framework. Monolito modular hexagonal com o Core sem dependência de framework, garantida por teste. Studio em canvas para montar fluxos Single, Handoff, Sequential e Concurrent, tools HTTP e MCP com credenciais criptografadas, canais Chatwoot e Webhook com idempotência e releases versionadas consumidas por API e SSE. Sobe com `docker compose`. | .NET 10 · C# · Microsoft.Agents.AI · PostgreSQL · Next.js · React Flow |
 | [**recado**](https://github.com/victorgermim/recado) | Mensageria transacional para hotelaria e serviços. A fila é o próprio PostgreSQL (`FOR UPDATE SKIP LOCKED`), cada canal tem seu ritmo, opt-out é respeitado e nada é enviado em dobro. CI com 100% de cobertura e E2E. Demo com `docker compose up`. | Node.js · Fastify · Prisma · PostgreSQL · Next.js · Playwright |
 | [**site-negocio-local**](https://github.com/victorgermim/site-negocio-local) | Modelo white label de site para negócio local, que gera páginas por serviço, cidade e bairro com dados estruturados para SEO local. | Next.js 16 · Tailwind 4 · GSAP |
@@ -50,7 +51,7 @@ Sou desenvolvedor full stack pleno na **TMB**, em São José dos Campos/SP. Trab
 ## Stack
 
 <p align="center">
-  <img alt="TypeScript, JavaScript, Node.js, C#, .NET, React, Next.js, Vue, Tailwind, PostgreSQL, MySQL, Prisma, Docker, GitHub Actions, Vitest, Linux e Vercel" src="https://skillicons.dev/icons?i=ts,js,nodejs,cs,dotnet,react,nextjs,vue,tailwind,postgres,mysql,prisma,docker,githubactions,vitest,linux,vercel&perline=9&theme=dark" />
+  <img alt="TypeScript, JavaScript, Python, Node.js, C#, .NET, React, Next.js, Vue, Tailwind, FastAPI, PostgreSQL, MySQL, Redis, Prisma, Docker, Google Cloud, Terraform, GitHub Actions, Vitest, Linux e Vercel" src="https://skillicons.dev/icons?i=ts,js,py,nodejs,cs,dotnet,react,nextjs,vue,tailwind,fastapi,postgres,mysql,redis,prisma,docker,gcp,terraform,githubactions,vitest,linux,vercel&perline=11&theme=dark" />
 </p>
 
 ## Livros que recomendo
